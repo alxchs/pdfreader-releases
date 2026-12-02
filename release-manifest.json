@@ -1,1 +1,37 @@
-{"releaseDate":"2026-11-27","downloads":{"linux":"https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.23/PdfReaderPro-linux-x64.tar.gz","windowsInstaller":"https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.23/PdfReaderPro-Setup-1.0.23.exe","android":"https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.24/PdfReaderPro.apk","windows":"https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.23/PdfReaderPro.exe"},"releaseNotes":"Android: versao de teste da atualizacao automatica, sem mudancas para quem usa.","version":"1.0.24","minVersion":"1.0.0"}
+{
+  "productName": "PDF Reader Professional",
+  "version": "1.0.25",
+  "releaseDate": "2026-12-02",
+  "releaseNotes": "Corrigido: Baixar e instalar volta a funcionar diretamente no Windows; o aplicativo passa a oferecer apenas atualizacoes disponiveis para o seu sistema.",
+  "minVersion": "1.0.0",
+  "downloadUrl": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.25/PdfReaderPro.exe",
+  "sizeBytes": 74792875,
+  "sha256": "777eb685df1270fa604ab21fc45c337889142de7ca0afac4c7c0c889d3bc381c",
+  "isMandatory": false,
+  "downloads": {
+    "windows": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.25/PdfReaderPro.exe",
+    "windowsInstaller": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.25/PdfReaderPro-Setup-1.0.25.exe",
+    "linux": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.25/PdfReaderPro-linux-x64.tar.gz",
+    "android": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.25/PdfReaderPro.apk"
+  },
+  "platforms": {
+    "windows": {
+      "version": "1.0.25",
+      "downloadUrl": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.25/PdfReaderPro.exe",
+      "sizeBytes": 74792875,
+      "sha256": "777eb685df1270fa604ab21fc45c337889142de7ca0afac4c7c0c889d3bc381c"
+    },
+    "linux": {
+      "version": "1.0.25",
+      "downloadUrl": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.25/PdfReaderPro-linux-x64.tar.gz",
+      "sizeBytes": 33138367,
+      "sha256": "01e33d02573ecd097b7409430b62142eeb7a484fa35ef698d506c2037e106875"
+    },
+    "android": {
+      "version": "1.0.25",
+      "downloadUrl": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.0.25/PdfReaderPro.apk",
+      "sizeBytes": 4290568,
+      "sha256": "9023adb8d63202b30c775901baca835dc37855063aeeb5a3521ed28ab89766c2"
+    }
+  }
+}
