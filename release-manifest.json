@@ -5,8 +5,8 @@
   "releaseNotes": "Novo: Kyra PDF Viewer Pro! Visual repaginado com o emblema oficial Kyra, nova paleta azul-marinho e azul-ciano em todas as plataformas e atualizacao automatica continua.",
   "minVersion": "1.0.0",
   "downloadUrl": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.1.0/PdfReaderPro.exe",
-  "sizeBytes": 74883204,
-  "sha256": "59db8bfbd9fae4589b11d34f198c44d9e30727a2dc381b15e310368cfb2f23ad",
+  "sizeBytes": 74711172,
+  "sha256": "bba6561bb39a6fab2e17704426af420b709ad515252bc7d58389be38492a618f",
   "isMandatory": false,
   "downloads": {
     "windows": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.1.0/PdfReaderPro.exe",
@@ -18,20 +18,20 @@
     "windows": {
       "version": "1.1.0",
       "downloadUrl": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.1.0/PdfReaderPro.exe",
-      "sizeBytes": 74883204,
-      "sha256": "59db8bfbd9fae4589b11d34f198c44d9e30727a2dc381b15e310368cfb2f23ad"
+      "sizeBytes": 74711172,
+      "sha256": "bba6561bb39a6fab2e17704426af420b709ad515252bc7d58389be38492a618f"
     },
     "linux": {
       "version": "1.1.0",
       "downloadUrl": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.1.0/PdfReaderPro-linux-x64.tar.gz",
-      "sizeBytes": 33590694,
-      "sha256": "16fe274f1d71ece54c8686b10c71c21caddec3ddf0b4c26f412cccb4c63b8f61"
+      "sizeBytes": 33425782,
+      "sha256": "c90dd9473d2b915946048d23a0c604af3c393ce074012afb01d199cb83c0d962"
     },
     "android": {
       "version": "1.1.0",
       "downloadUrl": "https://github.com/alxchs/pdfreader-releases/releases/download/v1.1.0/PdfReaderPro.apk",
-      "sizeBytes": 4699661,
-      "sha256": "320f568c9add7dee7ca68925346e6de4c94eb2e206453a1a2602fca562ca97af"
+      "sizeBytes": 4529617,
+      "sha256": "4cf48b0794cfbbe73b5e4013586a948a7f9d919d5f3a70989deea72361e547ae"
     }
   }
 }
